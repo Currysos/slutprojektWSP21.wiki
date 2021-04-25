@@ -7,4 +7,4 @@ Inloggnings slim: ![Inloggningskod](https://raw.githubusercontent.com/Currysos/s
 Registrerings slim: ![Registreringskod](https://raw.githubusercontent.com/Currysos/slutprojektWSP21/master/Log%20Bilder/Register_Slim.PNG)
 
 Har lanserat mitt spel på Google play store så om någon i familjen har android eller om du känner någon med android så kan du gärna tipsa. (=
-    Det är såpass lätt som att söka på Hyper Dodge eller gå in på denna länk(https://play.google.com/store/apps/details?id=com.CurrysoftGames.HyperDodge) för att ladda ner. 
+    Det är såpass lätt som att söka på Hyper Dodge eller gå in på denna länk (https://play.google.com/store/apps/details?id=com.CurrysoftGames.HyperDodge) för att ladda ner. 
