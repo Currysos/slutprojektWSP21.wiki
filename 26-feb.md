@@ -1,4 +1,4 @@
-# Blev klar med några skisser (=
+# Blev klar med några skisser (= (Det var på tiden)
 Skissade mest idag. Orkade inte så mycket mer, har precis haft lov liksom... 
 Det var inte så svårt.
 
