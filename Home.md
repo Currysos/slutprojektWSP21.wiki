@@ -1,1 +1,1 @@
-Welcome to the slutprojektWSP21 wiki!
+Här kommer jag att förklara vad jag gjort, när jag gjort det. Utöver det kommer jag att beskriva svårigheterna som jag stöter på, hur jag löser dessa problem och kanske lägga upp lite bilder på vad jag åstadkommit!
