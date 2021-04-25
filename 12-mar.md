@@ -1,5 +1,4 @@
 # Det var tydligen en inlämning idag...
-
 Det verkar som om det var en inlämning idag på hur mycket vi gjort hitils, d.v.s. inte så mycket. 
 
 Men det gav mig lite energi att börja programmera så jag fick klart inloggnings- och registreringsfunktionerna och kopplingarna till databasen. DB-Browser är fortfarande skit så det tog lite längre tid än förväntat men det löste sig tillslut med inlogg och registrering. 
