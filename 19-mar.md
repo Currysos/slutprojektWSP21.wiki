@@ -1,3 +1,2 @@
 # Missade lektionen, Whoopsie...
-
 Eller det är mer sant att säga att jag var med på uppropet men somnade igen på tangentbordet och vaknade vid lunch så fick inte så mycket gjort. 
